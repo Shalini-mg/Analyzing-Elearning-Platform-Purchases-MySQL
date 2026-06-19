@@ -144,8 +144,8 @@ Category Performance View creation.
 * Summary_Report.docx
 * Screenshots Folder
 
-  * 01_Database_Tables.png
-  * 02_Analytical_Outputs.png
+  * Database_Tables.png
+  * Analytical_Outputs.png
 
 ---
 
